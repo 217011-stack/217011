@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大宋風華：歷史、貨幣與文化學習網</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Noto Serif TC', serif;
+            background-color: #f4f1ea;
+            color: #332b2b;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1599408162165-430939f60f69?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .quiz-card {
+            display: none;
+        }
+
+        .quiz-card.active {
+            display: block;
+        }
+
+        .scroll-section {
+            padding: 4rem 1rem;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Hero Section -->
+    <header class="hero-gradient h-screen flex items-center justify-center text-center text-white">
+        <div class="px-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">大宋風華</h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90">穿越時空，探索中國文化的極致巔峰</p>
+            <a href="#intro" class="bg-yellow-700 hover:bg-yellow-800 text-white px-8 py-3 rounded-full transition duration-300">開始學習之旅</a>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 bg-white shadow-md z-50">
+        <div class="max-w-6xl mx-auto px-4 flex justify-between items-center py-4">
+            <div class="font-bold text-xl text-yellow-800">宋代學習網</div>
+            <div class="space-x-4 md:space-x-8 text-sm md:text-base">
+                <a href="#history" class="hover:text-yellow-700">歷史</a>
+                <a href="#economy" class="hover:text-yellow-700">貨幣</a>
+                <a href="#culture" class="hover:text-yellow-700">文化</a>
+                <a href="#quiz" class="bg-yellow-700 text-white px-4 py-2 rounded">知識測驗</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- History Section -->
+    <section id="history" class="scroll-section max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12 border-b-2 border-yellow-700 pb-2 inline-block mx-auto flex justify-center w-max">兩宋更迭</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-yellow-700">
+                <h3 class="text-xl font-bold mb-4">北宋 (960-1127)</h3>
+                <p class="text-gray-700 leading-relaxed">
+                    由宋太祖趙匡胤發動「陳橋兵變」建立。定都汴京（開封）。這是一個重文輕武的時代，雖然軍事上長期面臨遼、西夏的威脅，但文官政治與經濟繁榮達到了前所未有的高度。最終因「靖康之禍」被金朝所滅。
+                </p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-red-700">
+                <h3 class="text-xl font-bold mb-4">南宋 (1127-1279)</h3>
+                <p class="text-gray-700 leading-relaxed">
+                    宋高宗趙構在南方重建政權，定都臨安（杭州）。雖然疆域縮小，但海外貿易與南方開發極其發達。最終在「崖山海戰」後，隨著名臣陸秀夫背負幼主投海而宣告滅亡。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Economy Section -->
+    <section id="economy" class="bg-stone-200 scroll-section">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">貨幣與經濟</h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    
+                    <div class="bg-white p-4 mt-4 text-center rounded italic text-sm text-gray-600">
+                        世界上最早的紙幣：北宋交子（模擬圖）
+                    </div>
+                </div>
+                <div class="md:w-1/2 space-y-6">
+                    <div class="flex gap-4">
+                        <div class="bg-yellow-700 text-white w-12 h-12 flex items-center justify-center rounded-full shrink-0">1</div>
+                        <div>
+                            <h4 class="font-bold text-lg">交子與會子</h4>
+                            <p class="text-gray-600">為了解決四川地區鐵錢沉重不便的問題，誕生了最早的紙幣。北宋稱「交子」，南宋稱「會子」。</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="bg-yellow-700 text-white w-12 h-12 flex items-center justify-center rounded-full shrink-0">2</div>
+                        <div>
+                            <h4 class="font-bold text-lg">省陌制度</h4>
+                            <p class="text-gray-600">民間約定俗成以不足百文充當百文（如80文當100文使用），體現了當時貨幣流通的靈活性。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culture Section -->
+    <section id="culture" class="scroll-section max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">極致審美與科技</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded shadow-sm text-center">
+                <div class="text-4xl mb-4">🏺</div>
+                <h4 class="font-bold mb-2">五大名窯</h4>
+                <p class="text-sm text-gray-600">汝、官、哥、鈞、定，追求單色釉的純粹與素雅，定義了宋代極簡美學。</p>
+            </div>
+            <div class="bg-white p-6 rounded shadow-sm text-center">
+                <div class="text-4xl mb-4">📜</div>
+                <h4 class="font-bold mb-2">宋詞與理學</h4>
+                <p class="text-sm text-gray-600">從蘇軾、辛棄疾的豪放到朱熹的理學思想，宋代是中國思想文化的最高峰。</p>
+            </div>
+            <div class="bg-white p-6 rounded shadow-sm text-center">
+                <div class="text-4xl mb-4">⚙️</div>
+                <h4 class="font-bold mb-2">三大發明</h4>
+                <p class="text-sm text-gray-600">畢昇發明活字印刷術，指南針與火藥也在宋代得到廣泛應用與改良。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="bg-yellow-900 text-white scroll-section">
+        <div class="max-w-3xl mx-auto px-4">
+            <div id="quiz-intro" class="text-center">
+                <h2 class="text-3xl font-bold mb-6">大宋知識大挑戰</h2>
+                <p class="mb-8 opacity-80">測試一下你對宋朝的了解程度吧！共 10 題。</p>
+                <button onclick="startQuiz()" class="bg-yellow-600 hover:bg-yellow-700 px-10 py-3 rounded-full font-bold">開始測驗</button>
+            </div>
+
+            <div id="quiz-container" class="hidden">
+                <div class="mb-4 flex justify-between items-center text-sm">
+                    <span id="progress-text">問題 1 / 10</span>
+                    <span id="score-text">分數: 0</span>
+                </div>
+                <div id="questions-wrapper">
+                    <!-- Questions will be injected here by JS -->
+                </div>
+            </div>
+
+            <div id="quiz-result" class="hidden text-center">
+                <h2 class="text-4xl font-bold mb-4">測驗結束！</h2>
+                <p id="final-score" class="text-2xl mb-8"></p>
+                <button onclick="location.reload()" class="bg-white text-yellow-900 px-8 py-2 rounded-full font-bold">重新挑戰</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-800 text-stone-400 py-8 text-center text-sm">
+        <p>© 2024 大宋歷史學習專案 - 願與您一同領略宋代風華</p>
+    </footer>
+
+    <script>
+        const quizData = [
+            { q: "北宋的開國皇帝是誰，他透過哪一個事件取得帝位？", a: ["宋太祖，陳橋兵變", "宋太宗，靖康之禍", "宋真宗，澶淵之盟", "宋仁宗，慶曆新政"], correct: 0 },
+            { q: "宋朝發行了世界上最早的紙幣，請問其名稱為何？", a: ["會子", "交子", "寶鈔", "開元通寶"], correct: 1 },
+            { q: "哪位皇帝在位期間是宋朝發展的黃金時代，名臣如包拯輩出？", a: ["宋徽宗", "宋神宗", "宋仁宗", "宋高宗"], correct: 2 },
+            { q: "「省陌」現象是指下列何者？", a: ["強制使用紙幣", "以不足百文充當百文使用", "海外貿易稅收", "防止偽幣的制度"], correct: 1 },
+            { q: "宋神宗支持哪位大臣進行「熙寧變法」？", a: ["范仲淹", "司馬光", "王安石", "秦檜"], correct: 2 },
+            { q: "「靖康之禍」中被金人擄走的兩位皇帝是？", a: ["太祖、太宗", "神宗、哲宗", "徽宗、欽宗", "高宗、孝宗"], correct: 2 },
+            { q: "下列哪一組屬於宋代「五大名窯」？", a: ["汝、官、哥、鈞、定", "青花、粉彩、鬥彩", "唐三彩、龍泉", "越窯、邢窯"], correct: 0 },
+            { q: "南宋最後一戰，導致陸秀夫負主投海的是哪一戰？", a: ["襄陽之戰", "採石之戰", "崖山海戰", "郾城之戰"], correct: 2 },
+            { q: "宋詞「豪放派」的代表人物「蘇辛」是指哪兩位？", a: ["李清照、柳永", "蘇軾、辛棄疾", "周邦彥、姜夔", "歐陽修、晏殊"], correct: 1 },
+            { q: "北宋畢昇對世界文明最大的貢獻是發明了？", a: ["火藥", "指南針", "活字印刷術", "造紙術"], correct: 2 }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+
+        function startQuiz() {
+            document.getElementById('quiz-intro').classList.add('hidden');
+            document.getElementById('quiz-container').classList.remove('hidden');
+            showQuestion();
+        }
+
+        function showQuestion() {
+            const wrapper = document.getElementById('questions-wrapper');
+            const q = quizData[currentQuestion];
+            
+            let html = `
+                <div class="quiz-card active">
+                    <h3 class="text-xl mb-6">${q.q}</h3>
+                    <div class="grid gap-4">
+                        ${q.a.map((opt, i) => `
+                            <button onclick="checkAnswer(${i})" class="w-full text-left p-4 rounded bg-yellow-800 hover:bg-yellow-700 border border-yellow-600 transition">
+                                ${opt}
+                            </button>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+            wrapper.innerHTML = html;
+            document.getElementById('progress-text').innerText = `問題 ${currentQuestion + 1} / 10`;
+        }
+
+        function checkAnswer(index) {
+            if (index === quizData[currentQuestion].correct) {
+                score += 10;
+                document.getElementById('score-text').innerText = `分數: ${score}`;
+            }
+            
+            currentQuestion++;
+            if (currentQuestion < quizData.length) {
+                showQuestion();
+            } else {
+                showResult();
+            }
+        }
+
+        function showResult() {
+            document.getElementById('quiz-container').classList.add('hidden');
+            document.getElementById('quiz-result').classList.remove('hidden');
+            document.getElementById('final-score').innerText = `您的總分為：${score} 分`;
+        }
+    </script>
+</body>
+</html>
